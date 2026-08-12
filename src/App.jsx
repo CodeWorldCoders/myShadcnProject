@@ -1,6 +1,7 @@
 import { Button } from "@/components/ui/button";
 import Login from "./pages/Login";
 import Signup from "./pages/Signup";
+import About from "./pages/About";
 
 export function ButtonDefault() {
   return <Button>Button</Button>;
